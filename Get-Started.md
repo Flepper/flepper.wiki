@@ -57,7 +57,11 @@ The output query is: `DELETE FROM [Table]`
 
 ### Insert Statement
 
-`.Insert("table", "column1", "column2")
-.Values("value1", 2)`
+```csharp
+Insert("table", "column1", "column2")
+.Values("value1", 2)
+```
 
 The output query: `INSERT INTO [table] ([column1],[column2] ) VALUES ('value1',2)"`
+
+After create your query use `FlepperQueryBuilder.Build()` in order to generate the query.
